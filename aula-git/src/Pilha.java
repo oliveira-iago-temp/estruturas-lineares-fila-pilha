@@ -1,4 +1,3 @@
-package src;
 
 public class Pilha {
     private ExemploObjeto[] elementos;

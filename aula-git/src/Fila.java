@@ -1,4 +1,3 @@
-package src;
 
 public class Fila {
     private ExemploObjeto[] elementos;
